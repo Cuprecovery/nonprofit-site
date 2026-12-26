@@ -441,6 +441,22 @@ blockquote {
   .mission-header h2 { font-size: 2rem; }
 }
 
+.mission-vision {
+  box-sizing: border-box;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+  border-radius: 12px;
+}
+
+.mission-vision::before {
+  display: none;
+}
+
+.mission-vision h2,
+.mission-vision p {
+  color: #ffffff;
+}
+
 <style>
 /* Make the site responsive on mobile */
 body {
