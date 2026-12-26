@@ -62,15 +62,25 @@ h1, h2, h3 {
   color: #d4af37;
 }
 
-/* Mission Header Section */
-.mission-header {
-  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-              url('https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover no-repeat;
-  padding: 80px 20px;
-  color: #ffffff;
+/* Mission, Vision, and Why We Exist */
+.why-exist,
+.mission-vision {
+  box-sizing: border-box;
+  width: calc(100% + 40px);
+  margin: 40px -20px;
+  padding: 60px 20px;
   text-align: center;
-  border-radius: 12px;
-  margin: 40px 0;
+}
+
+.why-exist {
+  color: #ffffff;
+  background:
+    linear-gradient(135deg, rgba(27, 94, 32, 0.9) 0%, rgba(46, 125, 50, 0.9) 100%),
+    url('https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover no-repeat;
+}
+
+.mission-vision {
+  background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
 }
 
 .mission-content {
@@ -78,34 +88,35 @@ h1, h2, h3 {
   margin: 0 auto;
 }
 
-.mission-header h2 {
-  font-size: 2.5rem;
-  margin-bottom: 20px;
+.mission-vision-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.why-exist h2,
+.mission-vision h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
   color: #ffffff;
+  line-height: 1.15;
 }
 
-.mission-header h3 {
-  margin-top: 40px;
-  font-size: 1.8rem;
+.why-exist h2::after,
+.mission-vision h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 2px;
+  margin: 12px auto 0;
+  background: #d4af37;
+}
+
+.why-exist p,
+.mission-vision p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin-bottom: 35px;
   color: #ffffff;
-}
-
-.mission-list {
-  list-style: none;
-  padding: 0;
-  margin: 30px 0;
-}
-
-.mission-list li {
-  margin: 12px 0;
-  font-size: 1.1rem;
-}
-
-.mission-list li::before {
-  content: "✓ ";
-  color: #d4af37;
-  font-weight: bold;
-  margin-right: 8px;
 }
 
 blockquote {
@@ -347,114 +358,16 @@ blockquote {
   border-radius: 12px;
   box-shadow: 0 6px 18px rgba(0,0,0,0.25);
 }
-/* Mission & Vision Section */
-.mission-vision {
-  max-width: 900px;
-  margin: 60px auto;
-  padding: 0 20px;
-  text-align: center;
-}
-
-.mission-vision h2 {
-  font-size: 28px;
-  margin-bottom: 15px;
-  color: #1b4332; /* matches your green theme */
-}
-
-.mission-vision p {
-  font-size: 18px;
-  line-height: 1.7;
-  margin-bottom: 35px;
-  color: #333;
-}/* Make sure the mission-vision block stands out on all devices */
-.mission-vision {
-  max-width: 900px;
-  margin: 60px auto;
-  padding: 0 20px;
-  text-align: center;
-  position: relative;
-  z-index: 1;
-  /* Optional: add a soft background for readability if behind an image */
-  /* background: rgba(255,255,255,0.92); */
-  /* border-radius: 8px; */
-  /* box-shadow: 0 6px 20px rgba(0,0,0,0.05); */
-}
-.mission-vision h2 {
-  font-size: 2.8rem; /* slightly larger for prominence on desktop */
-  margin-bottom: 15px;
-  color: #1b4332;
-  line-height: 1.15;
-}
-.mission-vision p {
-  font-size: 1.125rem;
-  line-height: 1.7;
-  margin-bottom: 35px;
-  color: #333;
-}.mission-vision {
-  position: relative;
-}
-.mission-vision::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: rgba(0,0,0,0.25);
-  z-index: -1;
-}.mission-header {
-  background: url('https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover no-repeat;
-  padding: 80px 20px;
-  color: #0a0a0a;
-  text-align: center;
-  border-radius: 12px;
-  margin: 40px 0;
-  position: relative;
-}
-.mission-header::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(255,255,255,0.75); /* light overlay for readability */
-  z-index: 0;
-}
-.mission-content, .mission-header > * { position: relative; z-index: 1; }
-.mission-header {
-  position: relative;
-  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
-    url('https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover no-repeat;
-  padding: 80px 20px;
-  color: #fff;
-  text-align: center;
-  border-radius: 12px;
-  margin: 40px 0;
-}
-.mission-content {
-  position: relative;
-  z-index: 1;
-}
-.mission-header h2 {
-  font-size: 2.4rem;
-  margin-bottom: 12px;
-  color: #fff;
-  text-shadow: 0 1px 2px rgba(0,0,0,.6);
-}
 @media (max-width: 600px) {
-  .mission-header { padding: 60px 14px; }
-  .mission-header h2 { font-size: 2rem; }
-}
+  .why-exist,
+  .mission-vision {
+    padding: 48px 20px;
+  }
 
-.mission-vision {
-  box-sizing: border-box;
-  padding: 30px 20px;
-  background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
-  border-radius: 12px;
-}
-
-.mission-vision::before {
-  display: none;
-}
-
-.mission-vision h2,
-.mission-vision p {
-  color: #ffffff;
+  .why-exist h2,
+  .mission-vision h2 {
+    font-size: 2rem;
+  }
 }
 
 <style>
